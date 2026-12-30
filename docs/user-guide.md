@@ -1,6 +1,6 @@
 # rPlayFling user guide
 
-rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (58) and later.
+rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (101).
 
 Contents
 
@@ -20,8 +20,7 @@ Contents
 14. [Driving](#14-driving)
 15. [Troubleshooting](#15-troubleshooting)
 16. [What rPlayFling cannot do](#16-what-rplayfling-cannot-do)
-17. [Developer options](#17-developer-options)
-18. [Sending a log with a bug report](#18-sending-a-log-with-a-bug-report)
+17. [Sending a log with a bug report](#17-sending-a-log-with-a-bug-report)
 
 ---
 
@@ -32,6 +31,8 @@ Contents
 ## 1. Before you start
 
 **Install.** Join the beta at https://testflight.apple.com/join/rncgthyN and install rPlayFling from the TestFlight app.
+
+**The beta's limits.** The free beta plays 30 minutes on the car, then the car screen rests for 30 minutes. The car screen of 2.1 (101) works until January 28, 2027. Casting to a TV has no such limit.
 
 **What you need.** The iOS version decides what rPlayFling can do:
 
@@ -66,9 +67,9 @@ What you will see on the phone:
 
 <img src="images/phone-casting.png" width="300" alt="A YouTube video casting at 1080p, with the remote bar above the page">
 
-**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube is the exception on the road: on a cellular connection, and on a VPN, YouTube serves rPlayFling the 360p stream only, while on a home Wi-Fi it serves 1080p. That is YouTube's rule for the address the phone comes from, not a setting; see [Troubleshooting](#15-troubleshooting). A video often starts at 360p and moves up to 1080p a few seconds in, when the site releases the HD stream. That is normal. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
+**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube videos play on the car screen in up to 1080p from 2.1 (101) on; on cellular rPlayFling asks for 720p to save data. HD casts use more data than before. A video may start at 360p and get sharper a few seconds in; if HD is not available, it stays at 360p. See [Troubleshooting](#15-troubleshooting) for where YouTube is still 360p. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
 
-**Change the video.** While casting, open another video on the page, in the same tab or another. The car switches to it. In HD the switch takes a few seconds longer than at 360p.
+**Change the video.** While casting, open another video on the page, in the same tab or another. The car switches to it within several seconds.
 
 **Next and previous.** On a YouTube page the remote bar's next button plays the next video from the page's list, and so do the car's next and previous buttons and the steering wheel's track buttons.
 
@@ -237,7 +238,7 @@ Everything in [Cast a web video to the car](#2-cast-a-web-video-to-the-car) work
 
 **The phone and the TV must be on the same Wi-Fi**, and iOS must allow Local Network for rPlayFling (see [Before you start](#1-before-you-start)). The car does not have this requirement.
 
-**Quality** is the same as for the car: 1080p where the site offers it, as set under Cast Quality, with the same slow start at 360p on some videos.
+**Quality** is the same as for the car: 1080p where the site offers it, as set under Cast Quality, except for YouTube: most YouTube videos play at 360p on a TV for now. YouTube live streams are in HD.
 
 **Sites that refuse to play on a TV.** Some sites allow their video to play only where it was opened. Settings, Route Video Through Phone, has the phone fetch the video and hand it to the TV, which gets round that at the cost of the phone's Wi-Fi bandwidth. On by default.
 
@@ -286,7 +287,7 @@ Open Settings from the ••• menu on the phone.
 
 ## 14. Driving
 
-**The picture is hidden while the car moves**, and the sound keeps playing. rPlayFling goes by GPS speed; with no GPS answer, indoors or with Location not allowed, it goes by the driving limits the car itself reports. The picture comes back when the car stops. This is on by default and is what keeps rPlayFling in the App Store's good books.
+**The picture is hidden while the car moves**, and the sound keeps playing. rPlayFling goes by GPS speed; with no GPS answer, indoors or with Location not allowed, it goes by the driving limits the car itself reports. The picture comes back when the car stops. This is on by default.
 
 **Lists while moving.** Some cars limit lists while the car moves; this is the car's own rule, not rPlayFling's, and it applies to every CarPlay app. Steering wheel next and previous still work, and so does the YouTube app as a remote.
 
@@ -294,12 +295,20 @@ Open Settings from the ••• menu on the phone.
 
 ## 15. Troubleshooting
 
-**YouTube plays at 360p, and used to be 1080p.** Look at the connection, not the app. YouTube serves its HD streams to rPlayFling only from a home-style address: on the home Wi-Fi you get 1080p, on a cellular connection or through a VPN (including Google Fi's enhanced network and Google One VPN) you get 360p, signed in or not. In the car on cellular, 360p is what YouTube allows. Other sites, and YouTube live streams, are not affected. Casting from the YouTube app to the car goes through the same path and follows the same rule.
+**YouTube plays at 360p.** Update to 2.1 (101) or later first: YouTube changed how it hands out HD, and older versions get 360p for most videos. With 101, YouTube casts to the car screen play in up to 1080p. They can still be 360p:
 
+- in cars that use CarPlay's own video playback,
+- when you cast from the YouTube app instead of from rPlayFling,
+- on TVs,
+- while YouTube shows an ad, or when a video has no HD version.
 
 **"Video isn't available on this car. Audio keeps playing."** rPlayFling was set to use only the car's own video player (the "Use car's Video Playback feature" switch), and this car does not have one. Turn that switch off: rPlayFling then draws the picture itself, which works in every CarPlay car on iOS 26.4 and later.
 
-**360p.** On the car, a video that stays at 360p for its whole length usually has no 16:9 HD version at the site, or the site held back HD for an ad slot longer than usual. On the phone page, 360p is YouTube's mobile page itself; the car gets HD regardless.
+**The page on the phone is 360p.** That is YouTube's mobile page itself. Look at the quality label on the remote bar or on the car, not at the page.
+
+**Black bars around the picture.** Fit shows the whole picture, so it leaves bars where the screen has another shape. Press the picture-size button on the car's bar for Fill or Stretch.
+
+**"Free car time is used up".** The free beta plays 30 minutes on the car, then rests for 30. The message says how long is left.
 
 **The Cast menu finds no TV.** Allow Local Network for rPlayFling in iOS Settings, and check that the phone and the TV are on the same Wi-Fi. The car does not need Wi-Fi.
 
@@ -323,35 +332,7 @@ Open Settings from the ••• menu on the phone.
 
 ---
 
-## 17. Developer options
-
-A hidden page holds the switches that are still experiments or that most people never need. To open it, type `fling://developer` in rPlayFling's address bar on the phone. Everything on it is off by default unless said otherwise, and nothing there is needed for normal use.
-
-<p>
-<img src="images/phone-developer-1.png" width="215" alt="Developer page, top: the CarPlay switches"> <img src="images/phone-developer-2.png" width="215" alt="Developer page: the CarPlay notes and the AirPlay switches"> <img src="images/phone-developer-3.png" width="215" alt="Developer page: the AirPlay notes"> <img src="images/phone-developer-4.png" width="215" alt="Developer page, bottom: Diagnostics">
-</p>
-
-**CarPlay**
-
-- **Hide video while driving.** On by default. Off, the picture stays on the car screen while the car moves. This is your responsibility and your passengers'; the law in most places says the driver may not watch.
-- **Use car's Video Playback feature (new cars).** On, video goes through CarPlay's own video player, which only newer cars have; other cars then play the sound only. Off, rPlayFling draws the picture itself, which works on the cars most people have.
-- **YouTube app casts: TV player on the car.** On, a video cast from the YouTube app plays in YouTube's own TV player on the car screen, as on a Chromecast, in HD, with YouTube's own look. Only on cars where rPlayFling draws the picture itself. Off, the video plays through rPlayFling's own player like any cast.
-- **Chromecast receiver.** On, apps that cast to a Chromecast (YouTube, and many others) list "rPlayFling" on a Wi-Fi network that has internet access, and what they send plays on the car. On a car hotspot without internet, Cast apps do not search the network at all, so there the TV code is the way. Needs Settings, Receive casts from other apps, on.
-
-**AirPlay**
-
-- **AirPlay receiver.** On, other iPhones, iPads and Macs list "rPlayFling" in their AirPlay menu: their screen mirrors to the car, and the YouTube app's AirPlay button on those devices hands the video over to play on the car. Needs Settings, Receive casts from other apps, on. The phone that runs rPlayFling cannot AirPlay to itself with sound in the car; that is an iOS limit.
-- **Mirroring only (no video handoff).** On, senders only mirror their screen; apps are not offered the video handoff.
-- **Take the sender's audio.** On by default. On, the sender's sound comes along, as to any AirPlay device. Off, the sound stays on the sender, and iOS ends the mirroring after a minute.
-- **Same-phone audio (experiment).** Leave it off. It tries to play this phone's own AirPlay audio through a recording session and it breaks the phone's audio and the CarPlay session every time.
-
-**Diagnostics**
-
-- **Save log file** and **Share Log File.** See the next section.
-
----
-
-## 18. Sending a log with a bug report
+## 17. Sending a log with a bug report
 
 A log tells us what happened on your phone; TestFlight feedback alone carries no log.
 

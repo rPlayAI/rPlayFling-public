@@ -13,21 +13,21 @@ body:
     id: app
     attributes:
       label: rPlayFling version
-      placeholder: "2.1 (21)"
+      placeholder: "2.1 (101)"
     validations:
       required: true
   - type: input
     id: phone
     attributes:
       label: iPhone model and iOS version
-      placeholder: "iPhone 13, iOS 27.0"
+      placeholder: "iPhone 13, iOS 27.3"
     validations:
       required: true
   - type: input
     id: car
     attributes:
       label: Car or head unit
-      placeholder: "2024 VW Tiguan, CarPlay wireless / aftermarket head unit model"
+      placeholder: "2024 VW Tiguan, CarPlay wireless / aftermarket head unit model, screen size if you know it (1280x720)"
   - type: dropdown
     id: where
     attributes:
