@@ -1,6 +1,6 @@
 # rPlayFling user guide
 
-rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). **The exception is iOS 27.3, where the car screen works by touch only.** The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (105).
+rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). **The exception is iOS 27.3, where the car screen works by touch only.** The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (109).
 
 Contents
 
@@ -32,7 +32,7 @@ Contents
 
 **Install.** Join the beta at https://testflight.apple.com/join/rncgthyN and install rPlayFling from the TestFlight app.
 
-**The beta's limits.** The free beta plays 30 minutes on the car, then the car screen rests for 30 minutes. The car screen of 2.1 (105) works until January 29, 2027. Casting to a TV has no such limit.
+**The beta's limits.** The free beta plays 45 minutes on the car, then the car screen rests for 30 minutes. The car screen of 2.1 (109) works until January 29, 2027. Casting to a TV has no such limit.
 
 **What you need.** The iOS version decides what rPlayFling can do:
 
@@ -67,7 +67,7 @@ What you will see on the phone:
 
 <img src="images/phone-casting.png" width="300" alt="A YouTube video casting at 1080p, with the remote bar above the page">
 
-**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube videos play on the car screen in up to 1080p from 2.1 (105) on; on cellular rPlayFling asks for 720p to save data. HD casts use more data than before. A video may start at 360p and get sharper a few seconds in; if HD is not available, it stays at 360p. See [Troubleshooting](#15-troubleshooting) for where YouTube is still 360p. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
+**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube videos play on the car screen in up to 1080p from 2.1 (109) on, on Wi-Fi and on cellular. **1080p uses a lot more data:** if your plan is limited, choose Automatic (up to 1080p on Wi-Fi, 720p on cellular), 720p or 360p. A video may start at 360p and get sharper a few seconds in; if HD is not available, it stays at 360p. See [Troubleshooting](#15-troubleshooting) for where YouTube is still 360p. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
 
 **Change the video.** While casting, open another video on the page, in the same tab or another. The car switches to it, usually in 1 to 2 seconds on Wi-Fi; the picture turns sharp a moment later.
 
@@ -279,7 +279,7 @@ Open Settings from the ••• menu on the phone.
 - **FCast receiver.** Grayjay and other FCast apps can cast to rPlayFling. Off by default.
 - **Receive casts from other apps.** The YouTube app can find rPlayFling on the same Wi-Fi. On by default.
 - **Link YouTube with TV code** and **Unlink YouTube TV code.** See [Cast from the YouTube app](#7-cast-from-the-youtube-app).
-- **Cast Quality.** 1080p, 720p or 360p, from the next video you cast. Lower uses less data on cellular.
+- **Cast Quality.** 1080p (the default, on cellular too), Automatic, 720p or 360p, from the next video you cast. Automatic plays YouTube on the car screen in up to 1080p on Wi-Fi and 720p on cellular and hotspots. Lower uses less data.
 - **Block ads on websites.** Ad networks, trackers and pop-ups on the sites you browse. On by default. YouTube is not changed: its ads are YouTube's, and the cast follows the page through them.
 - **Mute phone while casting screen** and **Low-latency screen cast.** For screen casts; low latency is for the rPlay receiver, leave it off for TVs.
 - **Route Video Through Phone.** For TVs; see above.
@@ -297,7 +297,7 @@ Open Settings from the ••• menu on the phone.
 
 ## 15. Troubleshooting
 
-**YouTube plays at 360p.** Update to 2.1 (105) or later first: YouTube changed how it hands out HD, and older versions get 360p for most videos. With 105, YouTube casts to the car screen play in up to 1080p. They can still be 360p:
+**YouTube plays at 360p.** Update to 2.1 (109) or later first: YouTube changed how it hands out HD, and older versions get 360p for most videos. With 109, YouTube casts to the car screen play in up to 1080p. They can still be 360p:
 
 - in cars that use CarPlay's own video playback,
 - when you cast from the YouTube app instead of from rPlayFling,
@@ -310,7 +310,7 @@ Open Settings from the ••• menu on the phone.
 
 **Black bars around the picture.** Fit shows the whole picture, so it leaves bars where the screen has another shape. Press the picture-size button on the car's bar for Fill or Stretch.
 
-**"Free car time is used up".** The free beta plays 30 minutes on the car, then rests for 30. The message says how long is left.
+**"Free car time is used up".** The free beta plays 45 minutes on the car, then rests for 30. The message says how long is left.
 
 **The Cast menu finds no TV.** Allow Local Network for rPlayFling in iOS Settings, and check that the phone and the TV are on the same Wi-Fi. The car does not need Wi-Fi.
 

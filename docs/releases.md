@@ -1,11 +1,12 @@
 # Release notes
 
-## 2.1 (105) — December 30, 2026
+## 2.1 (109) — December 30, 2026
 
 Everything since 2.1 (79), the last public build.
 
 **YouTube casts in up to 1080p**
 - YouTube changed how it hands out HD, and casts of most normal videos were stuck at 360p. On the car screen they now play in up to 1080p, with the same toolbar and controls. If HD is not available, the video keeps playing at 360p.
+- 1080p is the default on Wi-Fi and on cellular. To save data, open Settings › Cast Quality on the phone and choose Automatic (up to 1080p on Wi-Fi, 720p on cellular), 720p or 360p.
 
 **Fast switching**
 - Pick another video and it is usually on the car in 1 to 2 seconds on Wi-Fi, with 1080p a second or two later.
@@ -16,7 +17,7 @@ Everything since 2.1 (79), the last public build.
 - **Touch only on iOS 27.3:** a knob or commander does not work on our car screen there. In a car without a touch screen, cast and control the video from the phone.
 
 **Web tab**
-- YouTube plays in HD by itself: up to 1080p on Wi-Fi, 720p on cellular. A quality you pick yourself is kept.
+- YouTube plays in HD by itself, up to 1080p, or 720p on cellular if Cast Quality is Automatic. A quality you pick yourself in the player is kept.
 - Fixed: videos freezing on the first picture, and live streams getting stuck at the start.
 - Fixed: the text size.
 
@@ -25,10 +26,10 @@ Everything since 2.1 (79), the last public build.
 - More reliable video in cars with CarPlay's own video playback.
 
 **The free beta's limits**
-- 30 minutes of playing on the car, then 30 minutes of rest. This build's car screen works until January 29, 2027.
+- 45 minutes of playing on the car, then 30 minutes of rest. This build's car screen works until January 29, 2027.
 
 **Known**
-- HD casts use more data.
+- 1080p uses a lot more data than 360p did, on cellular too. See Cast Quality above.
 - YouTube casts can still be 360p in cars that use CarPlay's own video playback, from the YouTube app, and on TVs.
 - Tested on iOS 27.0.1 and 27.3. Reports from other versions are welcome.
 
