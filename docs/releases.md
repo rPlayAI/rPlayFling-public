@@ -1,11 +1,15 @@
 # Release notes
 
-## 2.1 (101) — December 29, 2026
+## 2.1 (105) — December 30, 2026
 
 Everything since 2.1 (79), the last public build.
 
 **YouTube casts in up to 1080p**
 - YouTube changed how it hands out HD, and casts of most normal videos were stuck at 360p. On the car screen they now play in up to 1080p, with the same toolbar and controls. If HD is not available, the video keeps playing at 360p.
+
+**Fast switching**
+- Pick another video and it is usually on the car in 1 to 2 seconds on Wi-Fi, with 1080p a second or two later.
+- A video you pick always starts playing, also when the one before it was paused.
 
 **iOS 27.3**
 - The car screen works on iOS 27.3, with full touch: tap, scroll and type, also in the Web tab.
@@ -20,7 +24,7 @@ Everything since 2.1 (79), the last public build.
 - More reliable video in cars with CarPlay's own video playback.
 
 **The free beta's limits**
-- 30 minutes of playing on the car, then 30 minutes of rest. This build's car screen works until January 28, 2027.
+- 30 minutes of playing on the car, then 30 minutes of rest. This build's car screen works until January 29, 2027.
 
 **Known**
 - HD casts use more data.

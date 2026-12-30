@@ -32,7 +32,7 @@ Contents
 
 **Install.** Join the beta at https://testflight.apple.com/join/rncgthyN and install rPlayFling from the TestFlight app.
 
-**The beta's limits.** The free beta plays 30 minutes on the car, then the car screen rests for 30 minutes. The car screen of 2.1 (101) works until January 28, 2027. Casting to a TV has no such limit.
+**The beta's limits.** The free beta plays 30 minutes on the car, then the car screen rests for 30 minutes. The car screen of 2.1 (105) works until January 29, 2027. Casting to a TV has no such limit.
 
 **What you need.** The iOS version decides what rPlayFling can do:
 
@@ -67,9 +67,9 @@ What you will see on the phone:
 
 <img src="images/phone-casting.png" width="300" alt="A YouTube video casting at 1080p, with the remote bar above the page">
 
-**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube videos play on the car screen in up to 1080p from 2.1 (101) on; on cellular rPlayFling asks for 720p to save data. HD casts use more data than before. A video may start at 360p and get sharper a few seconds in; if HD is not available, it stays at 360p. See [Troubleshooting](#15-troubleshooting) for where YouTube is still 360p. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
+**Quality.** The cast is 1080p where the site offers it, 720p or 360p otherwise, as set under Settings, Cast Quality. YouTube videos play on the car screen in up to 1080p from 2.1 (105) on; on cellular rPlayFling asks for 720p to save data. HD casts use more data than before. A video may start at 360p and get sharper a few seconds in; if HD is not available, it stays at 360p. See [Troubleshooting](#15-troubleshooting) for where YouTube is still 360p. The quality label on the remote bar shows what is on the car right now. Do not judge the cast by the phone page's own quality menu: YouTube's mobile page plays 360p on the phone while the car gets HD.
 
-**Change the video.** While casting, open another video on the page, in the same tab or another. The car switches to it within several seconds.
+**Change the video.** While casting, open another video on the page, in the same tab or another. The car switches to it, usually in 1 to 2 seconds on Wi-Fi; the picture turns sharp a moment later.
 
 **Next and previous.** On a YouTube page the remote bar's next button plays the next video from the page's list, and so do the car's next and previous buttons and the steering wheel's track buttons.
 
@@ -295,7 +295,7 @@ Open Settings from the ••• menu on the phone.
 
 ## 15. Troubleshooting
 
-**YouTube plays at 360p.** Update to 2.1 (101) or later first: YouTube changed how it hands out HD, and older versions get 360p for most videos. With 101, YouTube casts to the car screen play in up to 1080p. They can still be 360p:
+**YouTube plays at 360p.** Update to 2.1 (105) or later first: YouTube changed how it hands out HD, and older versions get 360p for most videos. With 105, YouTube casts to the car screen play in up to 1080p. They can still be 360p:
 
 - in cars that use CarPlay's own video playback,
 - when you cast from the YouTube app instead of from rPlayFling,
