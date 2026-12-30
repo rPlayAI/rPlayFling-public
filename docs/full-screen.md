@@ -26,7 +26,7 @@ The same clip in full quality: [car-video-size.mp4](videos/car-video-size.mp4) (
 
 The same choice is in rPlayFling's Settings on the phone, under **Car video size**. On a car with a small screen, that is easier than the bar's button.
 
-With a knob or commander: turn until the size button on the bar is highlighted, then press.
+With a knob or commander (not on iOS 27.3, where the car screen is touch only): turn until the size button on the bar is highlighted, then press.
 
 ---
 

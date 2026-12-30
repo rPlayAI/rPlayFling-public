@@ -1,6 +1,6 @@
 # rPlayFling user guide
 
-rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (105).
+rPlayFling plays web videos, your own videos and photos, and casts from other apps on your car's CarPlay screen, and on TVs: Apple TV and AirPlay TVs, Chromecast and Google TV, and DLNA TVs and boxes. The car is what rPlayFling was built for, so this guide focuses on CarPlay; casting to a TV works the same way from the same Cast button, and the differences are in [Casting to a TV](#11-casting-to-a-tv). Everything on the car screen works with a touch screen and just as well with a rotary knob or commander, as in a Mazda or BMW; see [Cars with a knob or commander](#6-cars-with-a-knob-or-commander). **The exception is iOS 27.3, where the car screen works by touch only.** The guide walks through every feature in the order you will meet them. It is written for the TestFlight beta, 2.1 (105).
 
 Contents
 
@@ -37,7 +37,7 @@ Contents
 **What you need.** The iOS version decides what rPlayFling can do:
 
 - **iOS 18 or later:** the app installs, and casting to TVs works (AirPlay, Chromecast, DLNA). The car screen does not.
-- **iOS 26.4 or later:** video on the car screen, in any car or head unit with CarPlay, including iOS 27.2 and later. Newer cars with CarPlay's own video playback feature can also use the car's own video player.
+- **iOS 26.4 or later:** video on the car screen, in any car or head unit with CarPlay, including iOS 27.2 and later. **On iOS 27.3 it needs a touch screen:** a knob or commander does not work on it. Newer cars with CarPlay's own video playback feature can also use the car's own video player.
 
 To check: iOS Settings, General, About, iOS Version.
 
@@ -83,7 +83,7 @@ What you will see on the phone:
 
 ## 3. The car screen
 
-rPlayFling's car screen has tabs along the top and, while something plays, a bar along the bottom. Every control on it is reachable by touch or by the car's knob.
+rPlayFling's car screen has tabs along the top and, while something plays, a bar along the bottom. Every control on it is reachable by touch or, except on iOS 27.3, by the car's knob.
 
 **Tabs**
 
@@ -161,6 +161,8 @@ Full screen is for the Web tab. A video you cast from the phone with Cast, Car S
 ## 6. Cars with a knob or commander
 
 On cars with no touch screen (Mazda, BMW and others) rPlayFling is driven with the rotary knob.
+
+> **Not on iOS 27.3.** There the car screen works by touch only, and a knob or commander does nothing on it. You can still cast from the phone and control the video with the remote bar on the phone.
 
 **Lists and bars.** Turn to move the highlight, press to select. Tilt the knob to jump in that direction. The video bar's position slider takes the knob: turn to scrub, press to set.
 

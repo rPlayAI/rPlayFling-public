@@ -10,7 +10,7 @@ car while you are parked.
 
 **Which iOS for what:**
 - **iOS 18 or later:** casting to TVs (AirPlay, Chromecast, DLNA).
-- **iOS 26.4 or later:** video on the car screen, in any CarPlay car or head unit, including iOS 27.2 and later.
+- **iOS 26.4 or later:** video on the car screen, in any CarPlay car or head unit, including iOS 27.2 and later. **On iOS 27.3 the car screen needs a touch screen:** a knob or commander does not work on it.
 
 **[User guide](docs/user-guide.md)** · [Report a problem](https://github.com/rPlayAI/rPlayFling-public/issues) ·
 [Release notes](docs/releases.md)

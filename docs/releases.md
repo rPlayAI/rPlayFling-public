@@ -13,6 +13,7 @@ Everything since 2.1 (79), the last public build.
 
 **iOS 27.3**
 - The car screen works on iOS 27.3, with full touch: tap, scroll and type, also in the Web tab.
+- **Touch only on iOS 27.3:** a knob or commander does not work on our car screen there. In a car without a touch screen, cast and control the video from the phone.
 
 **Web tab**
 - YouTube plays in HD by itself: up to 1080p on Wi-Fi, 720p on cellular. A quality you pick yourself is kept.
